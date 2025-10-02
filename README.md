@@ -131,6 +131,3 @@ Feel free to reach out for collaboration, questions, or potential opportunities!
 - 📊 Risk Analysis & Financial Technology
 - 🤖 Machine Learning Solutions
 - 🚀 AI-Driven Decision Support Systems
-
-
-[<img src="https://github.com/shiv-rna/Airflow-Basics/blob/e4ea0578dc2f664532a17755fe21534a9bd33e51/docs/linkedin.png" alt="Linkedin" width="50"/>](https://www.linkedin.com/in/sr099/) [<img src="https://github.com/shiv-rna/Airflow-Basics/blob/e4ea0578dc2f664532a17755fe21534a9bd33e51/docs/twitterx.png" alt="TwitterX" width="50"/>](https://twitter.com/wtfisshivang)
